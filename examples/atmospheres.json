@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "mode": "factorial",
+  "events": 64,
+  "seeds": [23101, 23102, 23103, 23104],
+  "max_total_events": 768,
+  "base": {
+    "body": "moon",
+    "ground": "basalt",
+    "source": "gamma",
+    "lines": "0.511:2,1.275:1",
+    "direction": "cone",
+    "cone-deg": 30,
+    "height-m": 100,
+    "disc-radius-m": 2,
+    "layers": 40,
+    "physics": "FTFP_BERT",
+    "radius-m": 200,
+    "rings": 20,
+    "energy-bins": 40,
+    "depth-m": 0.5,
+    "depth-bins": 10
+  },
+  "vary": {"atmosphere": ["none", "mars", "earth"]}
+}

@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "mode": "factorial",
+  "events": 8,
+  "seeds": [23013, 23014],
+  "max_total_events": 32,
+  "base": {
+    "source": "gamma",
+    "energy-mev": 1.0,
+    "direction": "vertical",
+    "physics": "FTFP_BERT",
+    "rings": 4,
+    "energy-bins": 6,
+    "time-bins": 4,
+    "depth-bins": 2
+  },
+  "vary": {"body": ["vacuum", "moon"]}
+}

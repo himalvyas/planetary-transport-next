@@ -1,0 +1,51 @@
+name: Check simulator, studio and archived campaign
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ['3.10', '3.12', '3.14']
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Audit and test
+        run: |
+          python -m planetary_transport verify
+          python -m unittest discover -s tests -v
+          python -m planetary_transport report --check --out docs
+          for plan in examples/*.json
+          do
+            python simulate.py sweep "$plan" --dry-run > /dev/null
+          done
+          node tests/test_tracks.cjs
+          node --check planetary_transport/studio/app.js
+          bash -n "Open Studio.command"
+      - name: Check the installed package outside the source tree
+        run: |
+          python -m pip install .
+          cd "$RUNNER_TEMP"
+          planetary-transport verify
+          planetary-transport report --out installed-report
+          planetary-replay --out standalone.html
+
+  native-models:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check profiles, geometry, sampling and scoring without Geant4
+        run: |
+          cmake -S simulation -B build/accounting -DCMAKE_BUILD_TYPE=Release
+          cmake --build build/accounting --parallel 1
+          ctest --test-dir build/accounting --output-on-failure

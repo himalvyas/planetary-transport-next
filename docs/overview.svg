@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="562" viewBox="0 0 1180 562" role="img" aria-labelledby="title desc">
+<title id="title">Downward neutron entries by radius and model</title>
+<desc id="desc">The Earth model has the most compact distribution. Mars has the widest. The lunar model lies between them. Coverage measures the share inside the energy window.</desc>
+<rect width="1180" height="562" rx="20" fill="#f6f6f1"/>
+<g fill="#162c3b" font-family="Arial, sans-serif">
+<text x="48" y="48" fill="#006d67" font-size="15" font-weight="bold" letter-spacing="2">GEANT4   /   MARCH 2026   /   750,000 EVENTS</text>
+<text x="46" y="102" font-size="42" font-family="Georgia,serif">How far do downward neutrons spread?</text>
+<text x="48" y="144" font-size="18">Cumulative share of entries within the 49 km disc</text>
+<path d="M765 138 V470" stroke="#c4cfcc"/>
+<text x="800" y="144" font-size="18">Ring reaching 90% of entries</text>
+<path d="M104 435.0 H719" stroke="#cdd7d3"/>
+<text x="88" y="441.0" font-size="16" text-anchor="end">0%</text>
+<path d="M104 372.0 H719" stroke="#cdd7d3"/>
+<text x="88" y="378.0" font-size="16" text-anchor="end">25%</text>
+<path d="M104 309.0 H719" stroke="#cdd7d3"/>
+<text x="88" y="315.0" font-size="16" text-anchor="end">50%</text>
+<path d="M104 246.0 H719" stroke="#cdd7d3"/>
+<text x="88" y="252.0" font-size="16" text-anchor="end">75%</text>
+<path d="M104 183.0 H719" stroke="#cdd7d3"/>
+<text x="88" y="189.0" font-size="16" text-anchor="end">100%</text>
+<text x="104.0" y="462" font-size="16" text-anchor="middle">0</text>
+<text x="229.5" y="462" font-size="16" text-anchor="middle">10</text>
+<text x="355.0" y="462" font-size="16" text-anchor="middle">20</text>
+<text x="480.5" y="462" font-size="16" text-anchor="middle">30</text>
+<text x="606.0" y="462" font-size="16" text-anchor="middle">40</text>
+<text x="719.0" y="462" font-size="16" text-anchor="middle">49</text>
+<text x="412" y="489" font-size="16" text-anchor="middle">Radius (km)</text>
+<path d="M104 208.2 H719" stroke="#83948f" stroke-dasharray="4 5" />
+<text x="719" y="230" font-size="15" fill="#4d6575" text-anchor="end">90%</text>
+<path d="M104 435 H116.30 V206.75 H128.60 V183.26 H140.90 V183.00 H153.20 V183.00 H165.50 V183.00 H177.80 V183.00 H190.10 V183.00 H202.40 V183.00 H214.70 V183.00 H227.00 V183.00 H239.30 V183.00 H251.60 V183.00 H263.90 V183.00 H276.20 V183.00 H288.50 V183.00 H300.80 V183.00 H313.10 V183.00 H325.40 V183.00 H337.70 V183.00 H350.00 V183.00 H362.30 V183.00 H374.60 V183.00 H386.90 V183.00 H399.20 V183.00 H411.50 V183.00 H423.80 V183.00 H436.10 V183.00 H448.40 V183.00 H460.70 V183.00 H473.00 V183.00 H485.30 V183.00 H497.60 V183.00 H509.90 V183.00 H522.20 V183.00 H534.50 V183.00 H546.80 V183.00 H559.10 V183.00 H571.40 V183.00 H583.70 V183.00 H596.00 V183.00 H608.30 V183.00 H620.60 V183.00 H632.90 V183.00 H645.20 V183.00 H657.50 V183.00 H669.80 V183.00 H682.10 V183.00 H694.40 V183.00 H706.70 V183.00 H719.00 V183.00" fill="none" stroke="#00746b" stroke-width="3.7" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="116.30" cy="208.20" r="6" fill="#00746b" stroke="white" stroke-width="2"/>
+<path d="M800 191 h36" stroke="#00746b" stroke-width="4" stroke-dasharray="none"/>
+<text x="847" y="197" font-size="19" fill="#00746b" font-weight="bold">Earth</text>
+<text x="1132" y="197" font-size="19" text-anchor="end">0.00–0.98 km</text>
+<rect x="800" y="212" width="332" height="7" rx="3" fill="#dae2de"/>
+<rect x="800" y="212" width="171.20" height="7" rx="3" fill="#00746b"/>
+<text x="800" y="244" fill="#4d6575" font-size="16">51.57% inside the energy window</text>
+<path d="M104 435 H116.30 V410.43 H128.60 V383.39 H140.90 V364.33 H153.20 V349.35 H165.50 V336.59 H177.80 V325.32 H190.10 V315.15 H202.40 V305.85 H214.70 V297.27 H227.00 V289.36 H239.30 V282.05 H251.60 V275.25 H263.90 V268.95 H276.20 V263.06 H288.50 V257.55 H300.80 V252.43 H313.10 V247.66 H325.40 V243.14 H337.70 V238.93 H350.00 V234.98 H362.30 V231.27 H374.60 V227.80 H386.90 V224.54 H399.20 V221.49 H411.50 V218.61 H423.80 V215.90 H436.10 V213.34 H448.40 V210.94 H460.70 V208.66 H473.00 V206.52 H485.30 V204.52 H497.60 V202.63 H509.90 V200.84 H522.20 V199.16 H534.50 V197.58 H546.80 V196.08 H559.10 V194.69 H571.40 V193.37 H583.70 V192.13 H596.00 V190.98 H608.30 V189.87 H620.60 V188.85 H632.90 V187.91 H645.20 V187.03 H657.50 V186.20 H669.80 V185.44 H682.10 V184.74 H694.40 V184.09 H706.70 V183.51 H719.00 V183.00" fill="none" stroke="#bd4723" stroke-width="3.7" stroke-linejoin="round" stroke-dasharray="11 4"/>
+<circle cx="473.00" cy="208.20" r="6" fill="#bd4723" stroke="white" stroke-width="2"/>
+<path d="M800 295 h36" stroke="#bd4723" stroke-width="4" stroke-dasharray="11 4"/>
+<text x="847" y="301" font-size="19" fill="#bd4723" font-weight="bold">Mars</text>
+<text x="1132" y="301" font-size="19" text-anchor="end">28.42–29.40 km</text>
+<rect x="800" y="316" width="332" height="7" rx="3" fill="#dae2de"/>
+<rect x="800" y="316" width="264.29" height="7" rx="3" fill="#bd4723"/>
+<text x="800" y="348" fill="#4d6575" font-size="16">79.60% inside the energy window</text>
+<path d="M104 435 H116.30 V361.52 H128.60 V294.69 H140.90 V260.65 H153.20 V241.43 H165.50 V229.23 H177.80 V220.92 H190.10 V214.86 H202.40 V210.30 H214.70 V206.72 H227.00 V203.85 H239.30 V201.49 H251.60 V199.54 H263.90 V197.87 H276.20 V196.44 H288.50 V195.19 H300.80 V194.11 H313.10 V193.16 H325.40 V192.32 H337.70 V191.53 H350.00 V190.86 H362.30 V190.23 H374.60 V189.65 H386.90 V189.14 H399.20 V188.66 H411.50 V188.22 H423.80 V187.81 H436.10 V187.44 H448.40 V187.10 H460.70 V186.78 H473.00 V186.49 H485.30 V186.21 H497.60 V185.94 H509.90 V185.70 H522.20 V185.47 H534.50 V185.25 H546.80 V185.04 H559.10 V184.84 H571.40 V184.66 H583.70 V184.49 H596.00 V184.32 H608.30 V184.16 H620.60 V184.00 H632.90 V183.85 H645.20 V183.72 H657.50 V183.59 H669.80 V183.46 H682.10 V183.34 H694.40 V183.22 H706.70 V183.11 H719.00 V183.00" fill="none" stroke="#6550a4" stroke-width="3.7" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<circle cx="214.70" cy="208.20" r="6" fill="#6550a4" stroke="white" stroke-width="2"/>
+<path d="M800 399 h36" stroke="#6550a4" stroke-width="4" stroke-dasharray="4 3"/>
+<text x="847" y="405" font-size="19" fill="#6550a4" font-weight="bold">Moon</text>
+<text x="1132" y="405" font-size="19" text-anchor="end">7.84–8.82 km</text>
+<rect x="800" y="420" width="332" height="7" rx="3" fill="#dae2de"/>
+<rect x="800" y="420" width="331.99" height="7" rx="3" fill="#6550a4"/>
+<text x="800" y="452" fill="#4d6575" font-size="16">99.998% inside the energy window</text>
+<path d="M48 509 H1132" stroke="#c4cfcc"/>
+<text x="48" y="540" fill="#4d6575" font-size="16">Each step adds one 980 m ring. The energy window runs from 0.001 MeV to below 20 MeV. A track can enter repeatedly.</text>
+</g></svg>

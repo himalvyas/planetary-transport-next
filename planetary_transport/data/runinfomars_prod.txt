@@ -1,0 +1,7 @@
+tag = mars_prod
+planet = mars
+physics = FTFP_BERT_HP
+macro = (merged chunked run)
+event = 250000
+chunks = 25
+threads = 10

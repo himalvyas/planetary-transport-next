@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="studio" content="STUDIO_NONCE">
+<title>Planetary Transport · Simulation studio</title>
+<link rel="stylesheet" href="/style.css">
+<script src="/tracks.js" defer></script>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg viewBox="0 0 44 40" width="44" height="40" aria-hidden="true">
+      <g stroke="currentColor" stroke-width="1.7" fill="none">
+        <circle cx="22" cy="20" r="12.6"/><ellipse cx="22" cy="20" rx="21" ry="5.9" transform="rotate(-29 22 20)"/>
+        <path d="M10 24Q24 23 32 13"/>
+      </g><circle cx="37" cy="8" r="3.6" fill="#e47642" stroke="#fcfcfa" stroke-width="1.2"/>
+    </svg>
+    Planetary Transport <span>Studio</span>
+  </div>
+  <div class="status"><span id="engine">Connecting</span><span id="scope">Local session</span></div>
+</header>
+<main>
+ <aside>
+  <form id="setup" autocomplete="off">
+   <div class="formtop"><h2>Simulation</h2><button id="reset" type="button" class="text">Reset</button></div>
+   <div class="settings">
+    <fieldset id="bodies"><legend>Environment</legend>
+     <div class="planets">
+      <button type="button" data-body="earth"><i></i>Earth</button>
+      <button type="button" data-body="mars"><i></i>Mars</button>
+      <button type="button" data-body="moon"><i></i>Moon</button>
+      <button type="button" data-body="vacuum"><i></i>Vacuum</button>
+     </div>
+    </fieldset>
+    <div id="inputs"></div>
+   </div>
+   <div class="launch">
+    <div id="notice" role="status">Connecting to local engine…</div>
+    <button id="run" type="submit" disabled>Run simulation <span aria-hidden="true">↗</span></button>
+    <button id="stop" type="button" hidden>Cancel run</button>
+   </div>
+  </form>
+ </aside>
+ <article>
+  <div class="title">
+   <div><div id="tag" class="eyebrow">GEANT4</div><h1 id="heading">Particle transport</h1></div>
+   <div class="tools"><button id="pin" disabled>Pin baseline</button><button id="export" disabled>Export run ↓</button></div>
+  </div>
+  <div class="stats" id="stats"></div>
+  <section class="display">
+   <nav id="views" aria-label="Inspect run">
+    <button data-view="tracks" aria-pressed="true">3D tracks</button>
+    <button data-view="radial">Radius</button>
+    <button data-view="energy">Energy</button>
+    <button data-view="time">Arrival time</button>
+    <button data-view="ground">Depth</button>
+    <button data-view="layers">Air profile</button>
+   </nav>
+   <div class="stage" id="stage">
+    <div class="stagebar">
+     <label id="particleLabel"><span class="sr">Particle</span><select id="particle">
+      <option value="all">All particles</option><option value="neutron">Neutrons</option><option value="gamma">Gamma rays</option>
+     </select></label>
+     <label id="eventLabel"><span class="sr">Event</span><select id="event"><option value="">All traced events</option></select></label>
+     <label id="directionLabel" hidden><span class="sr">Crossing direction</span><select id="direction"><option value="down">Downward</option><option value="up">Upward</option></select></label>
+     <span id="legend"><b></b> Neutron <b></b> Gamma</span>
+     <button id="home" title="Reset camera" aria-label="Reset camera">Fit view</button>
+    </div>
+    <canvas id="paths" tabindex="0" aria-label="3D particle tracks. Drag to rotate, shift-drag to pan, wheel to zoom. Arrow keys rotate. Home resets."></canvas>
+    <div id="plot" hidden></div>
+    <div id="detail" aria-live="polite"></div>
+   </div>
+   <div class="foot"><span id="context"></span><span id="hint">Drag to orbit · Shift to pan · Scroll to zoom</span></div>
+  </section>
+  <section id="comparison" hidden><h2>Pinned comparison</h2><div id="diff"></div></section>
+  <details class="payload"><summary>Inspect exact run parameters</summary><pre id="resolved"></pre></details>
+  <p class="fine" id="policy">Simulation output stays on this machine. Export a completed run to keep it after the session ends.</p>
+ </article>
+</main>
+<noscript>JavaScript is needed for the interactive controls. Use simulate.py for the command line.</noscript>
+</body>
+</html>

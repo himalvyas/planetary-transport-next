@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "mode": "factorial",
+  "events": 24,
+  "seeds": [
+    317
+  ],
+  "max_total_events": 24,
+  "base": {
+    "body": "mars",
+    "source": "mixed",
+    "direction": "cone",
+    "physics": "FTFP_BERT_HP",
+    "height-m": 120,
+    "disc-radius-m": 4,
+    "mean-neutrons": 2,
+    "mean-gammas": 4,
+    "cone-deg": 35,
+    "ground": "sand",
+    "upper-depth-m": 0.08,
+    "lower-ground": "basalt",
+    "layers": 20,
+    "rings": 20,
+    "radius-m": 160.0,
+    "depth-bins": 12,
+    "depth-m": 0.3,
+    "energy-bins": 48,
+    "time-bins": 60,
+    "time-max-ns": 20000.0,
+    "trace-events": 8,
+    "trace-limit": 8000
+  },
+  "vary": {}
+}

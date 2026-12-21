@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "planetary-transport"
+version = "2.0.0"
+description = "Run and validate configurable planetary Geant4 experiments with interactive 3D traces"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+planetary-transport = "planetary_transport.cli:main"
+planetary-sweep = "planetary_transport.experiments:main"
+planetary-replay = "planetary_transport.replay:main"
+
+[tool.setuptools]
+packages = ["planetary_transport"]
+
+[tool.setuptools.package-data]
+planetary_transport = ["data/*", "assets/*", "studio/*"]
