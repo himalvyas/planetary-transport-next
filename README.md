@@ -59,6 +59,6 @@ The first command runs offline. The second runs native controls for solid angle,
 
 The models use flat local surfaces, dry atmospheric profiles and material proxies. Counts are detector entries. Repeated entries and secondary particles can raise them above the number of primaries. The model has no external observational calibration. The original segmented probe and the new continuous detector count different boundaries.
 
-The archived simulations come from Himal Vyas’s physics project at Queen Mary University of London. Explore the [atlas](docs/index.html), [batch analysis](METHODS.md), [input record](DATA.md) and [event probe](simulation/README.md). Run `python3 -m planetary_transport verify` to audit those inputs.
+The archived simulations come from Himal Vyas’s [physics dissertation and original Geant4 model](https://github.com/himalvyas/planetary-transport-original) at Queen Mary University of London. Explore the [atlas](docs/index.html), [batch analysis](METHODS.md), [input record](DATA.md) and [event probe](simulation/README.md). Run `python3 -m planetary_transport verify` to audit those inputs.
 
 This project uses the [Geant4 toolkit](https://geant4.web.cern.ch/download/license), developed by the Geant4 Collaboration. The toolkit and its physics data are installed separately.

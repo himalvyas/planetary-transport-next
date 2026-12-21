@@ -2,7 +2,7 @@
 
 ## One campaign
 
-The archived model outputs come from `analysis/runs_submission_20260312_142524` in the original final-year project. The private research archive contains the historical source, run matrix, three exported reference tables and twelve merged data and metadata files. A separate undated series had different counts and is excluded here.
+The [original physics project](https://github.com/himalvyas/planetary-transport-original) includes the historical source, run matrix, three reference tables and twelve merged data and metadata files. This simulator uses the same [dated campaign](https://github.com/himalvyas/planetary-transport-original/tree/main/analysis/runs_submission_20260312_142524) as the tables and figures in the public edition. A separate undated series had different counts and is excluded here.
 
 [The input bundle](planetary_transport/data) contains fourteen files plus a [SHA-256 manifest](planetary_transport/data/SHA256SUMS). For each of Earth, Mars and Moon, four merged files were copied byte for byte and placed in one flat directory. Their names retain the original model tags.
 
